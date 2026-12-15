@@ -1,0 +1,5 @@
+39 coordinate-compatible pairs, 17 free edge classes.
+Examined 464 choices of 27 edges respecting adjacency equalities.
+1 graph(s) match the fixed coordinates and all nine rows.
+14 within-column pairs. Only sigma resolves them alone.
+Minimum double cover size 5. Example: sigma t omega a2 c1

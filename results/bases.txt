@@ -1,0 +1,7 @@
+k=2 ell=0 bases=4 minimum_overlap=0 forced=0 unchanged_at_cap=10
+k=2 ell=1 bases=2 minimum_overlap=1 forced=1 unchanged_at_cap=10
+k=2 ell=2 bases=1 minimum_overlap=2 forced=2 unchanged_at_cap=10
+k=3 ell=0 bases=8 minimum_overlap=0 forced=0 unchanged_at_cap=8
+k=3 ell=1 bases=4 minimum_overlap=1 forced=1 unchanged_at_cap=8
+k=3 ell=2 bases=2 minimum_overlap=2 forced=2 unchanged_at_cap=8
+k=3 ell=3 bases=1 minimum_overlap=3 forced=3 unchanged_at_cap=8

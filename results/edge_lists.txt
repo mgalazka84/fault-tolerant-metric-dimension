@@ -1,0 +1,5 @@
+H: 17 vertices, 27 edges, diameter 6. Round trip passed.
+G_3_0: 186 vertices, 1074 edges, diameter 10. Round trip passed.
+G_3_1: 186 vertices, 1090 edges, diameter 10. Round trip passed.
+G_3_2: 186 vertices, 1106 edges, diameter 10. Round trip passed.
+G_3_3: 186 vertices, 1122 edges, diameter 10. Round trip passed.
