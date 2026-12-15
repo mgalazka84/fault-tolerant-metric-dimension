@@ -1,0 +1,4 @@
+Figure 1 passed. All 10 edges, 9 distance pairs and the shortest path agree.
+Figure 2 passed. All 10 edges and 14 matrix entries agree with the full graph.
+H: all 17 labels, 27 edges, 9 exact rows and 560 triples checked.
+Figure 3 and Table 1 passed.

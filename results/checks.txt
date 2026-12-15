@@ -1,0 +1,29 @@
+H: all 17 labels, 27 edges, 9 exact rows and 560 triples checked.
+k=2 h=0 n=6 edges=5 diameter=3 ftdim=4 OK
+  MILP demand 1: optimum 2 (15 pairs)
+  MILP demand 2: optimum 4 (15 pairs)
+k=2 h=1 n=20 edges=30 diameter=8 ftdim=7 OK
+  MILP demand 1: optimum 2 (190 pairs)
+  MILP demand 2: optimum 7 (190 pairs)
+k=2 h=2 n=34 edges=55 diameter=13 ftdim=10 OK
+  MILP demand 1: optimum 2 (561 pairs)
+  MILP demand 2: optimum 10 (561 pairs)
+k=3 h=0 n=186 edges=1074 diameter=10 ftdim=6 OK
+  MILP demand 1: optimum 3 (17205 pairs)
+  MILP demand 2: optimum 6 (17205 pairs)
+k=3 h=1 n=186 edges=1090 diameter=10 ftdim=15 OK
+  MILP demand 1: optimum 3 (17205 pairs)
+  MILP demand 2: optimum 15 (17205 pairs)
+k=3 h=2 n=186 edges=1106 diameter=10 ftdim=24 OK
+  MILP demand 1: optimum 3 (17205 pairs)
+  MILP demand 2: optimum 24 (17205 pairs)
+k=3 h=3 n=186 edges=1122 diameter=10 ftdim=33 OK
+  MILP demand 1: optimum 3 (17205 pairs)
+  MILP demand 2: optimum 33 (17205 pairs)
+k=4 h=0 n=1162 edges=19312 diameter=10 ftdim=8 OK
+k=4 h=1 n=1162 edges=19364 diameter=10 ftdim=35 OK
+k=4 h=2 n=1162 edges=19416 diameter=10 ftdim=62 OK
+k=4 h=3 n=1162 edges=19468 diameter=10 ftdim=89 OK
+k=4 h=4 n=1162 edges=19520 diameter=10 ftdim=116 OK
+k=5 h=5 n=6925 edges=314770 diameter=10 ftdim=415 OK
+All requested checks passed.
